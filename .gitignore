@@ -1,0 +1,35 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+.nuxt/
+.output/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local Git history backups
+.git-backup/
+
+# Generated TypeScript files
+*.tsbuildinfo
+
+# Temporary files
+*.gitignore.txt
+
+# Local Git history backups
+.git-backup/
